@@ -339,7 +339,7 @@ require_once __DIR__ . '/db.php';   // for LOC_RETENTION_DAYS
         <div>
           <span class="pill"><img class="pill-logo" src="xgone-logo.png" alt="XGOne" width="111" height="20"> All-in-one business management platform</span>
           <h1>Simplify Facilities Management.<br><span>Control Every Job, Team and Asset.</span></h1>
-          <p class="lead">Manage maintenance requests, work orders, inspections, staff, contractors, assets and service operations – all from one centralised platform.</p>
+          <p class="lead">Manage maintenance requests, work orders, inspections, staff, contractors, assets and service operations – all from one Centralised Facilities Management Software.</p>
           <p class="lead">From reactive maintenance to scheduled services, give your office and field teams the tools to work smarter, communicate faster and stay in control.</p>
           <div class="actions">
             <a class="btn" href="#contact">Arrange a Free Demo →</a>
