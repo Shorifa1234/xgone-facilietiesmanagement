@@ -7,7 +7,7 @@ $home   = $static ? 'index.html' : 'index.php';
 <html lang="en">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy | XGTECH Ltd</title>
+  <title>Privacy Policy | XGOne Facilities Management</title>
   <meta name="description" content="How XGTECH Ltd collects, uses and protects your personal data.">
   <style>
     :root{--navy:#06265d;--navy2:#03183e;--green:#65b51c;--ink:#14213b;--muted:#586579;--line:#e4e9f1;--pale:#f4f7fb}

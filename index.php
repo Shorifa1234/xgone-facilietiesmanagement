@@ -77,11 +77,27 @@ require_once __DIR__ . '/db.php';   // for LOC_RETENTION_DAYS
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>XGTECH Ltd | Technology That Empowers Your Business</title>
-  <meta name="description" content="XGTECH Ltd builds XGOne, an all-in-one business management platform for construction, property management, field service, engineering and facilities management businesses.">
-  <meta property="og:title" content="XGTECH Ltd | Technology That Empowers Your Business">
-  <meta property="og:description" content="Manage your people, projects, stock, customers and finances in one place with XGOne by XGTECH.">
+  <title>XGOne Facilities Management | Centralised Facilities Management Software</title>
+  <meta name="description" content="XGOne Facilities Management is centralised facilities management software for UK businesses. Manage maintenance requests, work orders, inspections, staff, contractors and assets in one place.">
+  <link rel="canonical" href="https://facilitiesmanagementsoftware.co.uk/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:site_name" content="XGOne Facilities Management">
+  <meta property="og:title" content="XGOne Facilities Management | Centralised Facilities Management Software">
+  <meta property="og:description" content="Manage maintenance requests, work orders, inspections, staff, contractors and assets from one centralised facilities management platform.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://facilitiesmanagementsoftware.co.uk/">
+  <meta property="og:image" content="https://facilitiesmanagementsoftware.co.uk/Dashboard4.jpeg">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "XGOne Facilities Management",
+    "alternateName": ["XGOne FM", "facilitiesmanagementsoftware.co.uk"],
+    "url": "https://facilitiesmanagementsoftware.co.uk/"
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">

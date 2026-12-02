@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin-locations.php
+Disallow: /api-location.php
+
+Sitemap: https://facilitiesmanagementsoftware.co.uk/sitemap.xml

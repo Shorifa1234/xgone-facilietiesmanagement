@@ -36,5 +36,8 @@ foreach (glob($root . $imgPattern, GLOB_BRACE) as $img) {
   copy($img, $out . '/' . basename($img));
   echo 'copied docs/' . basename($img) . "\n";
 }
+foreach (['robots.txt', 'sitemap.xml'] as $f) {
+  if (is_file("$root/$f")) { copy("$root/$f", "$out/$f"); echo "copied docs/$f\n"; }
+}
 file_put_contents("$out/.nojekyll", '');   // serve files as-is on GitHub Pages
 echo "done\n";
